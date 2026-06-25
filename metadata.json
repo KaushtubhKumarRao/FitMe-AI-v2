@@ -1,0 +1,8 @@
+{
+  "name": "FitTrack",
+  "description": "An elite AI-powered personal trainer and sports nutrition dietitian dashboard utilizing Gemini recommendation splits and USDA lookup diaries.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
